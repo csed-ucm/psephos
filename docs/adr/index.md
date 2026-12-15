@@ -15,9 +15,9 @@ to its proposal Discussion once created).
 
 | Number | Status | Title | Discussion |
 |---|---|---|---|
-| — | `proposed` | API versioning — v1/v2 coexistence & deprecation path | *(proposal being drafted)* |
-| — | `proposed` | Auth model — OAuth2 client-credentials migration vs ABAC + Redis sessions | *(links #7, #84)* |
-| — | `proposed` | Real-time layer — WebSocket vs HTTP streams + observability | *(links #86)* |
+| — | `proposed` | API versioning — v1/v2 coexistence & deprecation path | [#96](https://github.com/csed-ucm/psephos/discussions/96) |
+| — | `proposed` | Auth model — OAuth2 client-credentials migration vs ABAC + Redis sessions | [#97](https://github.com/csed-ucm/psephos/discussions/97) |
+| — | `proposed` | Real-time layer — WebSocket vs HTTP streams + observability | [#98](https://github.com/csed-ucm/psephos/discussions/98) |
 
 ## How to add a decision
 
@@ -29,3 +29,7 @@ to its proposal Discussion once created).
    and regenerate this index, then commit.
 
 > **Note:** `docs/adr/` is generated content — never hand-edit ADR files.
+>
+> **Category note:** the repo's discussions started without an **ADRs** category
+> (category creation is GitHub-UI-only), so the three proposals above currently
+> live in *General*; move them to *ADRs* when the category is created.
