@@ -18,6 +18,7 @@ to its proposal Discussion once created).
 | — | `proposed` | API versioning — v1/v2 coexistence & deprecation path | [#96](https://github.com/csed-ucm/psephos/discussions/96) |
 | — | `proposed` | Auth model — OAuth2 client-credentials migration vs ABAC + Redis sessions | [#97](https://github.com/csed-ucm/psephos/discussions/97) |
 | — | `proposed` | Real-time layer — WebSocket vs HTTP streams + observability | [#98](https://github.com/csed-ucm/psephos/discussions/98) |
+| — | `proposed` | Plugin & app framework — core → plugins (fields, nodes, connectors) → apps | [#100](https://github.com/csed-ucm/psephos/discussions/100) |
 
 ## How to add a decision
 
@@ -31,5 +32,5 @@ to its proposal Discussion once created).
 > **Note:** `docs/adr/` is generated content — never hand-edit ADR files.
 >
 > **Category note:** the repo's discussions started without an **ADRs** category
-> (category creation is GitHub-UI-only), so the three proposals above currently
+> (category creation is GitHub-UI-only), so the proposals above currently
 > live in *General*; move them to *ADRs* when the category is created.
